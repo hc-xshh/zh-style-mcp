@@ -1,0 +1,30 @@
+[project]
+name = "zh-style-mcp"
+version = "0.1.1"
+description = "MCP server for scanning Chinese drafts for AI-ish style tells (phrase list hits, sentence length, digit density)"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "hc-xshh" }]
+keywords = ["mcp", "chinese", "writing", "style", "editing"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Topic :: Text Processing :: Linguistic",
+]
+dependencies = ["mcp>=1.2"]
+
+[project.urls]
+Homepage = "https://github.com/hc-xshh/zh-style-mcp"
+Repository = "https://github.com/hc-xshh/zh-style-mcp"
+
+[project.scripts]
+zh-style-mcp = "zh_style_mcp.server:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/zh_style_mcp"]
