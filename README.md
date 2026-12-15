@@ -26,8 +26,21 @@
 }
 ```
 
-魔搭 MCP 广场托管（streamable HTTP）：在
-<https://modelscope.cn/mcp/servers/xiangshanhaha/zh-style-mcp> 打开后复制接入地址。
+魔搭 MCP 广场托管（streamable HTTP，免费，不用自己部署）：
+
+- 服务页：<https://modelscope.cn/mcp/servers/xiangshanhaha/zh-style-mcp>
+- 接入地址：`https://mcp.api-inference.modelscope.net/7436fb6499e740/mcp`
+
+```json
+{
+  "mcpServers": {
+    "zh-style-mcp": {
+      "type": "streamable_http",
+      "url": "https://mcp.api-inference.modelscope.net/7436fb6499e740/mcp"
+    }
+  }
+}
+```
 
 ## 扫出来长什么样
 
